@@ -1319,6 +1319,11 @@
     "role": "dessert",
     "zh": "蓝莓夸克甜点"
   },
+  "Muutokset ruokalistalla mahdollisia": {
+    "en_search": "menu sign restaurant board",
+    "role": "side",
+    "zh": "菜单可能有所变动"
+  },
   "Myskikurpitsa-kookoskeittoa": {
     "en_search": "squash soup, coconut soup",
     "role": "main",
