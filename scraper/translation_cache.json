@@ -529,6 +529,11 @@
     "role": "sauce",
     "zh": "酸奶酸奶油黄瓜酱"
   },
+  "Joulukinkku": {
+    "en_search": "roasted christmas ham sliced",
+    "role": "main",
+    "zh": "圣诞火腿"
+  },
   "Juures-inkiväärisosekeittoa": {
     "en_search": "root vegetable soup",
     "role": "main",
@@ -558,6 +563,11 @@
     "en_search": "Cheesy rainbow trout soup",
     "role": "main",
     "zh": "芝士虹鳟鱼汤"
+  },
+  "Juustoista linssi-pastapaistosta": {
+    "en_search": "lentil pasta bake cheese",
+    "role": "main",
+    "zh": "奶酪扁豆意面烤盘"
   },
   "Juustoista uunimakkaraa": {
     "en_search": "cheesy baked sausage",
@@ -994,6 +1004,11 @@
     "role": "staple",
     "zh": "厚切薯条"
   },
+  "Lanttulaatikko": {
+    "en_search": "rutabaga casserole swedish food",
+    "role": "side",
+    "zh": "传统瑞典芜菁甘蓝煲"
+  },
   "Lempeän mausteinen kalapata": {
     "en_search": "fish stew bowl",
     "role": "main",
@@ -1098,6 +1113,11 @@
     "en_search": "lentil curry bowl",
     "role": "main",
     "zh": "扁豆咖喱"
+  },
+  "Linssimureketta jouluisilla mausteilla": {
+    "en_search": "spiced lentil loaf slice",
+    "role": "main",
+    "zh": "节日香料扁豆饼"
   },
   "Lohi-nuudelivuokaa": {
     "en_search": "Salmon noodle casserole",
@@ -1519,6 +1539,11 @@
     "role": "main",
     "zh": "菠菜汤和鸡蛋"
   },
+  "Piparkakkurahkaa": {
+    "en_search": "gingerbread quark dessert cream",
+    "role": "dessert",
+    "zh": "姜饼夸克乳酪甜点"
+  },
   "Pippuri-kermakastiketta": {
     "en_search": "pepper cream sauce, white sauce, creamy sauce",
     "role": "sauce",
@@ -1538,6 +1563,11 @@
     "en_search": "carrot lentil soup, vegetable soup",
     "role": "main",
     "zh": "胡萝卜扁豆汤"
+  },
+  "Porkkanalaatikkoa": {
+    "en_search": "carrot casserole dish",
+    "role": "side",
+    "zh": "胡萝卜煲"
   },
   "Porkkanaohukaisia": {
     "en_search": "Carrot fritters, savory pancakes",
@@ -1684,6 +1714,16 @@
     "role": "sauce",
     "zh": "粉红胡椒奶油芝士酱"
   },
+  "Ruohosipuli-jogurttikastike": {
+    "en_search": "chive yogurt dip sauce",
+    "role": "sauce",
+    "zh": "细香葱酸奶酱"
+  },
+  "Rusinasoppaa": {
+    "en_search": "raisin soup dessert",
+    "role": "dessert",
+    "zh": "葡萄干汤"
+  },
   "Ruskeaa kastiketta": {
     "en_search": "brown gravy, meat sauce, savory sauce",
     "role": "sauce",
@@ -1708,6 +1748,11 @@
     "en_search": "game meat mushroom soup",
     "role": "main",
     "zh": "烟熏野味鸡油菌汤"
+  },
+  "Sinappista kermakastiketta": {
+    "en_search": "creamy mustard sauce",
+    "role": "sauce",
+    "zh": "奶油芥末酱"
   },
   "Sinappista uunimakkaraa": {
     "en_search": "Baked sausage, mustard sausage",
@@ -2174,6 +2219,11 @@
     "role": "main",
     "zh": "烤肉土豆砂锅"
   },
+  "Vegaaninen mureke": {
+    "en_search": "vegan loaf plant based slice",
+    "role": "main",
+    "zh": "素食肉饼"
+  },
   "Vegaaninen punajuuri-jauhis-juustokiusaus CHEF": {
     "en_search": "vegan casserole beetroot",
     "role": "main",
@@ -2183,6 +2233,11 @@
     "en_search": "vegan casserole, potato bake",
     "role": "main",
     "zh": "素肉土豆泥砂锅"
+  },
+  "Vegaanista kurkku-kaurajogurttikastiketta": {
+    "en_search": "cucumber oat yogurt sauce",
+    "role": "sauce",
+    "zh": "黄瓜燕麦酸奶酱"
   },
   "Vegaanista punajuuri-jauhis-juustokiusausta": {
     "en_search": "vegan casserole,beetroot gratin,plant-based bake",
