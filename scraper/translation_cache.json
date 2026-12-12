@@ -1979,6 +1979,11 @@
     "role": "sauce",
     "zh": "番茄酱"
   },
+  "Tomaattinen vihannessalsakastike": {
+    "en_search": "tomato vegetable salsa sauce",
+    "role": "sauce",
+    "zh": "番茄蔬菜莎莎酱"
+  },
   "Tomaattista kalakeittoa": {
     "en_search": "fish soup, tomato broth",
     "role": "main",
@@ -2268,6 +2273,11 @@
     "en_search": "Vegetable sticks, chimichurri, steamed rice",
     "role": "main",
     "zh": "素食棒配香辣酱和米饭"
+  },
+  "Vegepuikot": {
+    "en_search": "crispy vegetable sticks fingers",
+    "role": "main",
+    "zh": "素食棒"
   },
   "Vihannes-nuudelivuokaa": {
     "en_search": "noodle casserole, vegetable bake, pasta gratin",
