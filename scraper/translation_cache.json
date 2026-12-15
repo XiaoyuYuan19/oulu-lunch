@@ -524,6 +524,11 @@
     "role": "main",
     "zh": "肉饼配百里香酱"
   },
+  "Jauhelihapuikkoja": {
+    "en_search": "minced meat rolls baked",
+    "role": "main",
+    "zh": "肉末卷饼"
+  },
   "Jogurtti-kermaviilitzatsiki": {
     "en_search": "tzatziki, white dip, yogurt sauce",
     "role": "sauce",
@@ -1713,6 +1718,11 @@
     "en_search": "crispy fish pieces",
     "role": "main",
     "zh": "脆皮鱼块"
+  },
+  "Rauhallista joulun aikaa!": {
+    "en_search": "merry christmas greeting",
+    "role": "side",
+    "zh": "节日快乐"
   },
   "Riisipuuroa": {
     "en_search": "rice porridge bowl",
