@@ -64,6 +64,11 @@
     "role": "staple",
     "zh": "印度香米饭"
   },
+  "Bataatti-kukkakaalikeitto G.": {
+    "en_search": "sweet potato cauliflower soup",
+    "role": "main",
+    "zh": "红薯花椰菜汤"
+  },
   "Bataatti-kukkakaalikeittoa": {
     "en_search": "sweet potato cauliflower soup, creamy vegetable soup",
     "role": "main",
@@ -573,6 +578,11 @@
     "en_search": "lentil pasta bake cheese",
     "role": "main",
     "zh": "奶酪扁豆意面烤盘"
+  },
+  "Juustoista parsakaalikeittoa": {
+    "en_search": "creamy broccoli soup",
+    "role": "main",
+    "zh": "浓郁西兰花汤"
   },
   "Juustoista uunimakkaraa": {
     "en_search": "cheesy baked sausage",
@@ -1459,6 +1469,11 @@
     "role": "main",
     "zh": "防风草浓汤"
   },
+  "Palvikalkkuna-pastapaistos": {
+    "en_search": "baked pasta turkey cheese",
+    "role": "main",
+    "zh": "熏火鸡意面焗烤"
+  },
   "Pannukakku": {
     "en_search": "pancake, flat cake, dessert",
     "role": "dessert",
@@ -1683,6 +1698,11 @@
     "en_search": "turkey vegetable curry",
     "role": "main",
     "zh": "坚果火鸡蔬菜咖喱"
+  },
+  "Päivän vaihtuva ruoka": {
+    "en_search": "daily special dish",
+    "role": "main",
+    "zh": "今日特色菜"
   },
   "Quorn-linssi-kasviscurrya": {
     "en_search": "Quorn lentil curry",
