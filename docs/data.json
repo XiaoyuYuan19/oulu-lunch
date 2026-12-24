@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-23T15:05:21+00:00",
+  "updated_at": "2026-12-24T15:00:17+00:00",
   "dates": [
-    20261223,
     20261224,
     20261225,
     20261226,
     20261227,
     20261228,
-    20261229
+    20261229,
+    20261230
   ],
-  "today": 20261223,
+  "today": 20261224,
   "restaurants": [
     {
       "name": "Kerttu",
@@ -27,14 +27,6 @@
       "provider": "jamix",
       "external_url": "https://juvenes.fi/kerttu/",
       "by_date": {
-        "20261223": {
-          "main": [],
-          "staple": [],
-          "sauce": [],
-          "salad": [],
-          "dessert": [],
-          "side": []
-        },
         "20261224": {
           "main": [],
           "staple": [],
@@ -76,6 +68,14 @@
           "side": []
         },
         "20261229": {
+          "main": [],
+          "staple": [],
+          "sauce": [],
+          "salad": [],
+          "dessert": [],
+          "side": []
+        },
+        "20261230": {
           "main": [],
           "staple": [],
           "sauce": [],
@@ -101,14 +101,6 @@
       "provider": "sodexo_hilla",
       "external_url": "https://www.sodexo.fi/ravintolat/ravintolat-hilla-ja-mustikka",
       "by_date": {
-        "20261223": {
-          "main": [],
-          "staple": [],
-          "sauce": [],
-          "salad": [],
-          "dessert": [],
-          "side": []
-        },
         "20261224": {
           "main": [],
           "staple": [],
@@ -150,6 +142,14 @@
           "side": []
         },
         "20261229": {
+          "main": [],
+          "staple": [],
+          "sauce": [],
+          "salad": [],
+          "dessert": [],
+          "side": []
+        },
+        "20261230": {
           "main": [],
           "staple": [],
           "sauce": [],
@@ -179,14 +179,6 @@
       "provider": "jamix",
       "external_url": "https://juvenes.fi/mara/",
       "by_date": {
-        "20261223": {
-          "main": [],
-          "staple": [],
-          "sauce": [],
-          "salad": [],
-          "dessert": [],
-          "side": []
-        },
         "20261224": {
           "main": [],
           "staple": [],
@@ -228,6 +220,14 @@
           "side": []
         },
         "20261229": {
+          "main": [],
+          "staple": [],
+          "sauce": [],
+          "salad": [],
+          "dessert": [],
+          "side": []
+        },
+        "20261230": {
           "main": [],
           "staple": [],
           "sauce": [],
@@ -257,14 +257,6 @@
       "provider": "jamix",
       "external_url": "https://juvenes.fi/foobar/",
       "by_date": {
-        "20261223": {
-          "main": [],
-          "staple": [],
-          "sauce": [],
-          "salad": [],
-          "dessert": [],
-          "side": []
-        },
         "20261224": {
           "main": [],
           "staple": [],
@@ -306,6 +298,14 @@
           "side": []
         },
         "20261229": {
+          "main": [],
+          "staple": [],
+          "sauce": [],
+          "salad": [],
+          "dessert": [],
+          "side": []
+        },
+        "20261230": {
           "main": [],
           "staple": [],
           "sauce": [],
@@ -335,23 +335,6 @@
       "provider": "jamix",
       "external_url": "https://juvenes.fi/medisiina/",
       "by_date": {
-        "20261223": {
-          "main": [],
-          "staple": [],
-          "sauce": [],
-          "salad": [],
-          "dessert": [],
-          "side": [
-            {
-              "fi": "Rauhallista joulun aikaa!",
-              "zh": "节日快乐",
-              "emoji": "🍽️",
-              "tags": [],
-              "is_premium": false,
-              "source": "INFO!"
-            }
-          ]
-        },
         "20261224": {
           "main": [],
           "staple": [],
@@ -420,6 +403,23 @@
           ]
         },
         "20261229": {
+          "main": [],
+          "staple": [],
+          "sauce": [],
+          "salad": [],
+          "dessert": [],
+          "side": [
+            {
+              "fi": "Rauhallista joulun aikaa!",
+              "zh": "节日快乐",
+              "emoji": "🍽️",
+              "tags": [],
+              "is_premium": false,
+              "source": "INFO!"
+            }
+          ]
+        },
+        "20261230": {
           "main": [],
           "staple": [],
           "sauce": [],
