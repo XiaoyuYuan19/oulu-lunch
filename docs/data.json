@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-31T15:37:38+00:00",
+  "updated_at": "2027-01-01T15:58:11+00:00",
   "dates": [
-    20261231,
     20270101,
     20270102,
     20270103,
     20270104,
     20270105,
-    20270106
+    20270106,
+    20270107
   ],
-  "today": 20261231,
+  "today": 20270101,
   "restaurants": [
     {
       "name": "Kerttu",
@@ -27,14 +27,6 @@
       "provider": "jamix",
       "external_url": "https://juvenes.fi/kerttu/",
       "by_date": {
-        "20261231": {
-          "main": [],
-          "staple": [],
-          "sauce": [],
-          "salad": [],
-          "dessert": [],
-          "side": []
-        },
         "20270101": {
           "main": [],
           "staple": [],
@@ -76,6 +68,14 @@
           "side": []
         },
         "20270106": {
+          "main": [],
+          "staple": [],
+          "sauce": [],
+          "salad": [],
+          "dessert": [],
+          "side": []
+        },
+        "20270107": {
           "main": [],
           "staple": [],
           "sauce": [],
@@ -101,14 +101,6 @@
       "provider": "sodexo_hilla",
       "external_url": "https://www.sodexo.fi/ravintolat/ravintolat-hilla-ja-mustikka",
       "by_date": {
-        "20261231": {
-          "main": [],
-          "staple": [],
-          "sauce": [],
-          "salad": [],
-          "dessert": [],
-          "side": []
-        },
         "20270101": {
           "main": [],
           "staple": [],
@@ -150,6 +142,14 @@
           "side": []
         },
         "20270106": {
+          "main": [],
+          "staple": [],
+          "sauce": [],
+          "salad": [],
+          "dessert": [],
+          "side": []
+        },
+        "20270107": {
           "main": [],
           "staple": [],
           "sauce": [],
@@ -179,14 +179,6 @@
       "provider": "jamix",
       "external_url": "https://juvenes.fi/mara/",
       "by_date": {
-        "20261231": {
-          "main": [],
-          "staple": [],
-          "sauce": [],
-          "salad": [],
-          "dessert": [],
-          "side": []
-        },
         "20270101": {
           "main": [],
           "staple": [],
@@ -228,6 +220,14 @@
           "side": []
         },
         "20270106": {
+          "main": [],
+          "staple": [],
+          "sauce": [],
+          "salad": [],
+          "dessert": [],
+          "side": []
+        },
+        "20270107": {
           "main": [],
           "staple": [],
           "sauce": [],
@@ -257,14 +257,6 @@
       "provider": "jamix",
       "external_url": "https://juvenes.fi/foobar/",
       "by_date": {
-        "20261231": {
-          "main": [],
-          "staple": [],
-          "sauce": [],
-          "salad": [],
-          "dessert": [],
-          "side": []
-        },
         "20270101": {
           "main": [],
           "staple": [],
@@ -306,6 +298,14 @@
           "side": []
         },
         "20270106": {
+          "main": [],
+          "staple": [],
+          "sauce": [],
+          "salad": [],
+          "dessert": [],
+          "side": []
+        },
+        "20270107": {
           "main": [],
           "staple": [],
           "sauce": [],
@@ -335,23 +335,6 @@
       "provider": "jamix",
       "external_url": "https://juvenes.fi/medisiina/",
       "by_date": {
-        "20261231": {
-          "main": [],
-          "staple": [],
-          "sauce": [],
-          "salad": [],
-          "dessert": [],
-          "side": [
-            {
-              "fi": "Rauhallista joulun aikaa!",
-              "zh": "节日快乐",
-              "emoji": "🍽️",
-              "tags": [],
-              "is_premium": false,
-              "source": "INFO!"
-            }
-          ]
-        },
         "20270101": {
           "main": [],
           "staple": [],
@@ -402,6 +385,14 @@
           "side": []
         },
         "20270106": {
+          "main": [],
+          "staple": [],
+          "sauce": [],
+          "salad": [],
+          "dessert": [],
+          "side": []
+        },
+        "20270107": {
           "main": [],
           "staple": [],
           "sauce": [],
